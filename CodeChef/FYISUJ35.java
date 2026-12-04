@@ -1,0 +1,16 @@
+class Codechef {
+    public static void main(String[] args) {
+        // Step 1: Declare and assign temperature (float)
+        double temp=28.3;
+        double level=125.6789;
+
+
+        // Step 2: Declare and assign rainfall level (double)
+
+
+        // Step 3: Print the weather data
+        System.out.println("Temperature: " + temp + " °C");
+        System.out.println("Rainfall Level: " + level + " mm");
+
+    }
+}
