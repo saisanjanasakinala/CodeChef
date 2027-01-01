@@ -1,9 +1,10 @@
 #include <stdio.h>
 
 int main() {
-    printf("********************\n");
-    printf("\tWELCOME!\n");
+    printf("********************");
 
+    printf("\n    WELCOME!\n");
+    
     printf("********************\n");
 return 0;
 }
